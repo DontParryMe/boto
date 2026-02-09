@@ -1,0 +1,5 @@
+.idea/
+urls.db
+build/
+boto.egg-info/
+app/__pycache__/
