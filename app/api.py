@@ -23,7 +23,7 @@ def shorten_url(
 
     repo.create(code=code, original_url=request.url)
 
-    return ShortenResponse(short_url=f"http://localhost:8000/{code}")
+    return ShortenResponse(short_url=code)
 
 
 @router.get("/{code}")
